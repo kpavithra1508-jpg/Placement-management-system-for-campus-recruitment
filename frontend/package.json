@@ -1,0 +1,32 @@
+{
+  "name": "placement-management-system-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "axios": "^1.6.8",
+    "clsx": "^2.1.0",
+    "framer-motion": "^11.0.8",
+    "lucide-react": "^0.344.0",
+    "next": "15.0.0-canary.190",
+    "react": "^19.0.0-rc",
+    "react-countup": "^6.5.3",
+    "react-dom": "^19.0.0-rc",
+    "recharts": "^2.12.2",
+    "tailwind-merge": "^2.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18.2",
+    "@types/react-dom": "^18.2",
+    "autoprefixer": "^10.4.18",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  }
+}
